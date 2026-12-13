@@ -97,15 +97,9 @@ docs/               screenshots and case study
 
 | Performance | Accessibility | Best Practices | SEO |
 |---|---|---|---|
-| 97 | 100 | 100 | 100 |
+| 98 | 100 | 100 | 100 |
 
 Run it in Chrome DevTools > Lighthouse on the deployed site.
-
-## Deploy (GitHub Pages)
-
-1. Push the project to a GitHub repository (the `node_modules` folder is ignored).
-2. Settings > Pages > Deploy from a branch > `main` / root.
-3. Add the live URL above, then submit the contact form once to confirm the Formspree activation email.
 
 ## Credits
 
