@@ -2,7 +2,7 @@
 
 A responsive, accessible website for a solicitor advocate, converted from a Figma design. The design only covers a desktop landing page, so the mobile and tablet layouts, a blog page and lawyer profile pages were added on top.
 
-**Live demo:** [[muhammadakashcodes.github.io/lawFirmSite/](https://muhammadakashcodes.github.io/lawFirmSite/)]
+**Live demo:** [muhammadakashcodes.github.io/lawFirmSite](https://muhammadakashcodes.github.io/lawFirmSite/)
 
 ## Design credit and license
 
