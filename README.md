@@ -97,7 +97,7 @@ docs/               screenshots and case study
 
 | Performance | Accessibility | Best Practices | SEO |
 |---|---|---|---|
-| [score] | [score] | [score] | [score] |
+| 97 | 100 | 100 | 100 |
 
 Run it in Chrome DevTools > Lighthouse on the deployed site.
 

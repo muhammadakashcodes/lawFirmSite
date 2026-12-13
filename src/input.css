@@ -1,54 +1,172 @@
-@font-face { font-family: 'Inter'; font-weight: 400; font-style: normal; font-display: swap; src: url('../assets/fonts/inter-latin-400-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Inter'; font-weight: 700; font-style: normal; font-display: swap; src: url('../assets/fonts/inter-latin-700-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Playfair Display'; font-weight: 400; font-style: normal; font-display: swap; src: url('../assets/fonts/playfair-display-latin-400-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Playfair Display'; font-weight: 700; font-style: normal; font-display: swap; src: url('../assets/fonts/playfair-display-latin-700-normal.woff2') format('woff2'); }
+@font-face {
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../assets/fonts/inter-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("../assets/fonts/inter-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../assets/fonts/playfair-display-latin-400-normal.woff2")
+    format("woff2");
+}
+@font-face {
+  font-family: "Playfair Display";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("../assets/fonts/playfair-display-latin-700-normal.woff2")
+    format("woff2");
+}
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
-  html { scroll-behavior: smooth; color-scheme: dark; scroll-padding-top: 6rem; }
-  body { @apply bg-black font-sans text-p text-white antialiased; }
-  :focus-visible { outline: 3px solid #F6E8B9; outline-offset: 3px; }
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    @apply bg-black font-sans text-p text-white antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid #f6e8b9;
+    outline-offset: 3px;
+  }
   @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }
 
 @layer components {
-  .wrap { @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8; }
-  .skip-link { @apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-cream focus:px-4 focus:py-2 focus:text-black; }
-  .eyebrow { @apply text-small uppercase tracking-[0.1em] text-cream; }
-  .icon { @apply h-7 w-7 shrink-0 fill-none stroke-current; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-  .icon-thin { stroke-width: .9; }
-  .icon-sm { stroke-width: 1.2; }
-  .btn { @apply inline-flex min-h-[50px] items-center justify-center border px-8 py-3 text-[0.875rem] lg:px-[45px] font-bold uppercase tracking-[0.15em] transition-colors duration-200; }
-  .btn-primary { @apply border-tan bg-gold text-black hover:border-white hover:bg-none hover:bg-black hover:text-white focus-visible:border-white focus-visible:bg-none focus-visible:bg-black focus-visible:text-white; }
-  .btn-alt { @apply border-cream bg-black text-cream hover:border-white hover:text-white focus-visible:border-white focus-visible:text-white; }
-  .nav-link { @apply inline-block py-2 text-p transition-colors hover:text-cream; }
+  .wrap {
+    @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8;
+  }
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-cream focus:px-4 focus:py-2 focus:text-black;
+  }
+  .eyebrow {
+    @apply text-small uppercase tracking-[0.1em] text-cream;
+  }
+  .icon {
+    @apply h-7 w-7 shrink-0 fill-none stroke-current;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .icon-thin {
+    stroke-width: 0.9;
+  }
+  .icon-sm {
+    stroke-width: 1.2;
+  }
+  .btn {
+    @apply inline-flex min-h-[50px] items-center justify-center border px-8 py-3 text-[0.875rem] lg:px-[45px] font-bold uppercase tracking-[0.15em] transition-colors duration-200;
+  }
+  .btn-primary {
+    @apply border-tan bg-gold text-black hover:border-white hover:bg-none hover:bg-black hover:text-white focus-visible:border-white focus-visible:bg-none focus-visible:bg-black focus-visible:text-white;
+  }
+  .btn-alt {
+    @apply border-cream bg-black text-cream hover:border-white hover:text-white focus-visible:border-white focus-visible:text-white;
+  }
+  .nav-link {
+    @apply inline-block py-2 text-p transition-colors hover:text-cream;
+  }
   @media (forced-colors: active) {
-    .gradient-text { background: none; -webkit-text-fill-color: currentColor; }
+    .gradient-text {
+      background: none;
+      -webkit-text-fill-color: currentColor;
+    }
   }
 }
 
-@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
-.rise { animation: rise .8s ease-out both; }
-.rise-late { animation: rise .8s .25s ease-out both; }
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 0.8s ease-out both;
+}
+.rise-late {
+  animation: rise 0.8s 0.25s ease-out both;
+}
 
-.field { @apply min-h-[60px] border-b border-tan bg-ink px-4 pb-0 pt-2; }
-.field:focus-within { outline: 3px solid #F6E8B9; outline-offset: 2px; }
-.field:has([aria-invalid="true"]) { border-color: #E8809A; }
-.field label { @apply block text-[0.875rem] leading-5 tracking-widest text-tan; }
-.field input, .field select, .field textarea { @apply w-full bg-transparent text-white outline-none; }
-.field input, .field select { @apply h-8; }
-.field textarea { @apply h-[112px] py-1; }
-.field select option { background: #131313; }
+.field {
+  @apply min-h-[60px] border-b border-tan bg-ink px-4 pb-0 pt-2;
+}
+.field:focus-within {
+  outline: 3px solid #f6e8b9;
+  outline-offset: 2px;
+}
+.field:has([aria-invalid="true"]) {
+  border-color: #e8809a;
+}
+.field label {
+  @apply block text-[0.875rem] leading-5 tracking-widest text-tan;
+}
+.field input,
+.field select,
+.field textarea {
+  @apply w-full bg-transparent text-white outline-none;
+}
+.field input,
+.field select {
+  @apply h-8;
+}
+.field textarea {
+  @apply h-[112px] py-1;
+}
+.field select option {
+  background: #131313;
+}
 
 /* Sticky header: transparent over the hero, solid and compact once the page scrolls. */
-.site-header { transition: background-color .2s ease, border-color .2s ease; border-bottom: 1px solid transparent; }
-.site-header .header-row { transition: padding .2s ease; }
-.site-header.is-scrolled { background-color: rgba(0, 0, 0, .94); border-bottom-color: #6C5830; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
-.site-header.is-scrolled .header-row { padding-top: .5rem; padding-bottom: .5rem; }
-.site-header.is-scrolled .site-logo { font-size: 2.25rem; }
+.site-header {
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+  border-bottom: 1px solid transparent;
+}
+.site-header .header-row {
+  transition: padding 0.2s ease;
+}
+.site-header.is-scrolled {
+  background-color: rgba(0, 0, 0, 0.94);
+  border-bottom-color: #6c5830;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+.site-header.is-scrolled .header-row {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.site-header.is-scrolled .site-logo {
+  font-size: 2.25rem;
+}

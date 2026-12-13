@@ -1,94 +1,233 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Steve Edwards, Associate Lawyer | Francis George</title>
-<meta name="description" content="Steve helps individuals and small businesses resolve civil disputes. He gives plain-spoken advice, prepares carefully and keeps a practical view of what a case is really worth.">
-<meta name="theme-color" content="#000000">
-<link rel="preload" href="assets/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23BEAE82'%3EFG%3C/text%3E%3C/svg%3E">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="dist/output.css">
-<script src="js/main.js" defer></script>
-</head>
-<body>
-<a href="#main" class="skip-link">Skip to main content</a>
-<!-- STEP 2: Header + mobile menu -->
-<header class="site-header fixed inset-x-0 top-0 z-30">
-  <div class="header-row mx-auto flex w-full items-center justify-between gap-6 px-5 py-6 sm:px-8 lg:px-16 lg:pt-10">
-    <a href="index.html#top" aria-label="FG, Francis George home" class="site-logo font-serif text-5xl leading-none text-tan lg:text-[3.75rem]">FG</a>
-    <nav aria-label="Primary" class="hidden lg:block xl:ml-[19vw]">
-      <ul class="flex gap-8 xl:gap-10">
-        <li><a class="nav-link" href="index.html#top">Home</a></li>
-        <li><a class="nav-link" href="index.html#about">About</a></li>
-        <li><a class="nav-link" href="index.html#services">Services</a></li>
-        <li><a class="nav-link" href="blog.html">Blog</a></li>
-      </ul>
-    </nav>
-    <a href="tel:+12812904755" class="nav-link hidden text-gray1 xl:ml-auto xl:mr-6 xl:block">Tel: 281-290-4755</a>
-    <a href="index.html#contact" class="btn btn-primary hidden lg:inline-flex">Contact</a>
-    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" class="-mr-2 inline-flex h-11 w-11 items-center justify-center text-cream lg:hidden">
-      <span class="sr-only">Open menu</span>
-      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-    </button>
-  </div>
-</header>
-
-<div id="mobile-menu" class="fixed inset-0 z-40 hidden overflow-y-auto bg-black lg:hidden" role="dialog" aria-modal="true" aria-label="Main menu">
-  <div class="wrap flex items-center justify-between py-6">
-    <span class="font-serif text-4xl text-tan" aria-hidden="true">FG</span>
-    <button id="menu-close" type="button" class="-mr-2 inline-flex h-11 w-11 items-center justify-center text-cream">
-      <span class="sr-only">Close menu</span>
-      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
-    </button>
-  </div>
-  <nav aria-label="Mobile" class="wrap pt-8">
-    <ul class="grid gap-2 font-serif text-h3">
-      <li><a class="block py-3" href="index.html#top">Home</a></li>
-      <li><a class="block py-3" href="index.html#about">About</a></li>
-      <li><a class="block py-3" href="index.html#services">Services</a></li>
-      <li><a class="block py-3" href="blog.html">Blog</a></li>
-    </ul>
-    <a href="tel:+12812904755" class="mt-8 block py-3 text-tan">Tel: 281-290-4755</a>
-    <a href="index.html#contact" class="btn btn-primary mt-4 w-full">Contact</a>
-  </nav>
-</div>
-
-<main id="main" class="wrap pb-20 pt-32 lg:pb-28 lg:pt-40">
-  <nav aria-label="Breadcrumb"><ol class="flex gap-2 text-small text-gray1"><li><a class="underline hover:text-cream" href="index.html#team">Our lawyers</a></li><li aria-hidden="true">/</li><li aria-current="page">Steve Edwards</li></ol></nav>
-  <div class="mt-10 grid gap-10 md:grid-cols-[auto_1fr] md:gap-16">
-    <div class="relative mx-auto aspect-[598/1128] w-56 self-start overflow-hidden bg-[#E9E9E9] md:mx-0 md:w-64">
-      <img src="assets/images/lawyer-1.webp" alt="Steve Edwards, Associate Lawyer" width="705" height="1128" class="h-full w-auto max-w-none">
-    </div>
-    <div class="max-w-2xl">
-      <p class="eyebrow">Associate Lawyer</p>
-      <h1 class="gradient-text mt-3 bg-gold-text bg-clip-text font-serif text-[clamp(2.25rem,7vw,3.75rem)] font-bold leading-tight text-transparent">Steve Edwards</h1>
-      <p class="mt-6">Steve helps individuals and small businesses resolve civil disputes. He gives plain-spoken advice, prepares carefully and keeps a practical view of what a case is really worth.</p>
-      <h2 class="mt-12 font-serif text-h3">Areas of focus</h2>
-      <ul class="mt-4 list-disc space-y-2 pl-5 marker:text-tan"><li>Contract and commercial disputes</li><li>Debt recovery</li><li>Property and tenancy disputes</li><li>Negligence and compensation claims</li><li>Negotiation, mediation and settlement</li><li>Representation in court hearings</li></ul>
-      <h2 class="mt-12 font-serif text-h3">How Steve works</h2>
-      <ul class="mt-4 space-y-3"><li><strong class="text-cream">Listen first.</strong> We start with what you want to achieve, not only what went wrong</li><li><strong class="text-cream">Explain the options.</strong> You get a clear view of the routes open to you, the likely cost and the risks</li><li><strong class="text-cream">Prepare thoroughly.</strong> Evidence, deadlines and strategy are organised early, so there are fewer surprises</li></ul>
-      <div class="mt-12 flex flex-wrap gap-4">
-        <a href="index.html#contact" class="btn btn-primary">Request a free consultation</a>
-        <a href="tel:+12812904755" class="btn btn-alt">Call 281-290-4755</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Steve Edwards, Associate Lawyer | Francis George</title>
+    <meta
+      name="description"
+      content="Steve helps individuals and small businesses resolve civil disputes. He gives plain-spoken advice, prepares carefully and keeps a practical view of what a case is really worth."
+    />
+    <meta name="theme-color" content="#000000" />
+    <link
+      rel="preload"
+      href="assets/fonts/playfair-display-latin-700-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/inter-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23BEAE82'%3EFG%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="dist/output.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <!-- STEP 2: Header + mobile menu -->
+    <header class="site-header fixed inset-x-0 top-0 z-30">
+      <div
+        class="header-row mx-auto flex w-full items-center justify-between gap-6 px-5 py-6 sm:px-8 lg:px-16 lg:pt-10"
+      >
+        <a
+          href="index.html#top"
+          aria-label="FG, Francis George home"
+          class="site-logo font-serif text-5xl leading-none text-tan lg:text-[3.75rem]"
+          >FG</a
+        >
+        <nav aria-label="Primary" class="hidden lg:block xl:ml-[19vw]">
+          <ul class="flex gap-8 xl:gap-10">
+            <li><a class="nav-link" href="index.html#top">Home</a></li>
+            <li><a class="nav-link" href="index.html#about">About</a></li>
+            <li><a class="nav-link" href="index.html#services">Services</a></li>
+            <li><a class="nav-link" href="blog.html">Blog</a></li>
+          </ul>
+        </nav>
+        <a
+          href="tel:+12812904755"
+          class="nav-link hidden text-gray1 xl:ml-auto xl:mr-6 xl:block"
+          >Tel: 281-290-4755</a
+        >
+        <a
+          href="index.html#contact"
+          class="btn btn-primary hidden lg:inline-flex"
+          >Contact</a
+        >
+        <button
+          id="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          class="-mr-2 inline-flex h-11 w-11 items-center justify-center text-cream lg:hidden"
+        >
+          <span class="sr-only">Open menu</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18" />
+          </svg>
+        </button>
       </div>
-      <p class="mt-10"><a class="underline hover:text-cream" href="index.html#team">&larr; Back to our lawyers</a></p>
-    </div>
-  </div>
-</main>
+    </header>
 
-<!-- STEP 8: Footer -->
-<footer class="border-t border-bronze">
-  <div class="wrap flex flex-col items-center gap-6 py-10 text-center lg:flex-row lg:justify-between lg:text-left">
-    <a href="index.html#top" aria-label="FG, home" class="font-serif text-4xl text-tan">FG</a>
-    <nav aria-label="Footer"><ul class="flex flex-wrap justify-center gap-x-8 gap-y-2">
-      <li><a class="nav-link" href="index.html#top">Home</a></li><li><a class="nav-link" href="index.html#about">About</a></li><li><a class="nav-link" href="index.html#services">Services</a></li><li><a class="nav-link" href="blog.html">Blog</a></li><li><a class="nav-link" href="index.html#contact">Contact</a></li>
-    </ul></nav>
-    <p class="text-small text-gray1">&copy; 2026 Francis George, Solicitor Advocate.</p>
-  </div>
-  <p class="wrap pb-10 text-center text-small text-gray1">Website design based on <a class="underline hover:text-cream" href="https://www.figma.com/community/file/1560266700490212315/elegant-dark-law-firm-website">&ldquo;Elegant Dark Law Firm Website&rdquo;</a> by Naghmeh, licensed under <a class="underline hover:text-cream" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Adapted for the web.</p>
-</footer>
-</body>
+    <div
+      id="mobile-menu"
+      class="fixed inset-0 z-40 hidden overflow-y-auto bg-black lg:hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Main menu"
+    >
+      <div class="wrap flex items-center justify-between py-6">
+        <span class="font-serif text-4xl text-tan" aria-hidden="true">FG</span>
+        <button
+          id="menu-close"
+          type="button"
+          class="-mr-2 inline-flex h-11 w-11 items-center justify-center text-cream"
+        >
+          <span class="sr-only">Close menu</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 5l14 14M19 5L5 19" />
+          </svg>
+        </button>
+      </div>
+      <nav aria-label="Mobile" class="wrap pt-8">
+        <ul class="grid gap-2 font-serif text-h3">
+          <li><a class="block py-3" href="index.html#top">Home</a></li>
+          <li><a class="block py-3" href="index.html#about">About</a></li>
+          <li><a class="block py-3" href="index.html#services">Services</a></li>
+          <li><a class="block py-3" href="blog.html">Blog</a></li>
+        </ul>
+        <a href="tel:+12812904755" class="mt-8 block py-3 text-tan"
+          >Tel: 281-290-4755</a
+        >
+        <a href="index.html#contact" class="btn btn-primary mt-4 w-full"
+          >Contact</a
+        >
+      </nav>
+    </div>
+
+    <main id="main" class="wrap pb-20 pt-32 lg:pb-28 lg:pt-40">
+      <nav aria-label="Breadcrumb">
+        <ol class="flex gap-2 text-small text-gray1">
+          <li>
+            <a class="underline hover:text-cream" href="index.html#team"
+              >Our lawyers</a
+            >
+          </li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page">Steve Edwards</li>
+        </ol>
+      </nav>
+      <div class="mt-10 grid gap-10 md:grid-cols-[auto_1fr] md:gap-16">
+        <div
+          class="relative mx-auto aspect-[598/1128] w-56 self-start overflow-hidden bg-[#E9E9E9] md:mx-0 md:w-64"
+        >
+          <img
+            src="assets/images/lawyer-1.webp"
+            alt="Steve Edwards, Associate Lawyer"
+            width="705"
+            height="1128"
+            class="h-full w-auto max-w-none"
+          />
+        </div>
+        <div class="max-w-2xl">
+          <p class="eyebrow">Associate Lawyer</p>
+          <h1
+            class="gradient-text mt-3 bg-gold-text bg-clip-text font-serif text-[clamp(2.25rem,7vw,3.75rem)] font-bold leading-tight text-transparent"
+          >
+            Steve Edwards
+          </h1>
+          <p class="mt-6">
+            Steve helps individuals and small businesses resolve civil disputes.
+            He gives plain-spoken advice, prepares carefully and keeps a
+            practical view of what a case is really worth.
+          </p>
+          <h2 class="mt-12 font-serif text-h3">Areas of focus</h2>
+          <ul class="mt-4 list-disc space-y-2 pl-5 marker:text-tan">
+            <li>Contract and commercial disputes</li>
+            <li>Debt recovery</li>
+            <li>Property and tenancy disputes</li>
+            <li>Negligence and compensation claims</li>
+            <li>Negotiation, mediation and settlement</li>
+            <li>Representation in court hearings</li>
+          </ul>
+          <h2 class="mt-12 font-serif text-h3">How Steve works</h2>
+          <ul class="mt-4 space-y-3">
+            <li>
+              <strong class="text-cream">Listen first.</strong> We start with
+              what you want to achieve, not only what went wrong
+            </li>
+            <li>
+              <strong class="text-cream">Explain the options.</strong> You get a
+              clear view of the routes open to you, the likely cost and the
+              risks
+            </li>
+            <li>
+              <strong class="text-cream">Prepare thoroughly.</strong> Evidence,
+              deadlines and strategy are organised early, so there are fewer
+              surprises
+            </li>
+          </ul>
+          <div class="mt-12 flex flex-wrap gap-4">
+            <a href="index.html#contact" class="btn btn-primary"
+              >Request a free consultation</a
+            >
+            <a href="tel:+12812904755" class="btn btn-alt">Call 281-290-4755</a>
+          </div>
+          <p class="mt-10">
+            <a class="underline hover:text-cream" href="index.html#team"
+              >&larr; Back to our lawyers</a
+            >
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <!-- STEP 8: Footer -->
+    <footer class="border-t border-bronze">
+      <div
+        class="wrap flex flex-col items-center gap-6 py-10 text-center lg:flex-row lg:justify-between lg:text-left"
+      >
+        <a
+          href="index.html#top"
+          aria-label="FG, home"
+          class="font-serif text-4xl text-tan"
+          >FG</a
+        >
+        <nav aria-label="Footer">
+          <ul class="flex flex-wrap justify-center gap-x-8 gap-y-2">
+            <li><a class="nav-link" href="index.html#top">Home</a></li>
+            <li><a class="nav-link" href="index.html#about">About</a></li>
+            <li><a class="nav-link" href="index.html#services">Services</a></li>
+            <li><a class="nav-link" href="blog.html">Blog</a></li>
+            <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <p class="text-small text-gray1">
+          &copy; 2026 Francis George, Solicitor Advocate.
+        </p>
+      </div>
+      <p class="wrap pb-10 text-center text-small text-gray1">
+        Website design based on
+        <a
+          class="underline hover:text-cream"
+          href="https://www.figma.com/community/file/1560266700490212315/elegant-dark-law-firm-website"
+          >&ldquo;Elegant Dark Law Firm Website&rdquo;</a
+        >
+        by Naghmeh, licensed under
+        <a
+          class="underline hover:text-cream"
+          href="https://creativecommons.org/licenses/by/4.0/"
+          >CC BY 4.0</a
+        >. Adapted for the web.
+      </p>
+    </footer>
+  </body>
 </html>

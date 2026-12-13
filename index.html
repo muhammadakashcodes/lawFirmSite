@@ -1,236 +1,776 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Francis George | Solicitor Advocate: Civil, Business and Family Law</title>
-<meta name="description" content="Francis George, Solicitor Advocate. Trusted legal advice in civil litigation, business law and family law. Request a free consultation.">
-<meta name="theme-color" content="#000000">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<meta property="og:type" content="website">
-<meta property="og:title" content="Francis George | Solicitor Advocate">
-<meta property="og:description" content="Trusted legal advice in civil litigation, business law and family law. Request a free consultation.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LegalService","name":"Francis George, Solicitor Advocate","description":"Civil litigation, business law and family law.","telephone":"+1-281-290-4755","email":"Mail@ourdomain.com","address":{"@type":"PostalAddress","streetAddress":"32 Street","addressLocality":"London"}}</script>
-<link rel="stylesheet" href="dist/output.css">
-<script src="js/main.js" defer></script>
-<script src="js/form.js" defer></script>
-</head>
-<body>
-<a href="#main" class="skip-link">Skip to main content</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Francis George | Solicitor Advocate: Civil, Business and Family Law
+    </title>
+    <meta
+      name="description"
+      content="Francis George, Solicitor Advocate. Trusted legal advice in civil litigation, business law and family law. Request a free consultation."
+    />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/fonts/inter-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/playfair-display-latin-700-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Francis George | Solicitor Advocate" />
+    <meta
+      property="og:description"
+      content="Trusted legal advice in civil litigation, business law and family law. Request a free consultation."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LegalService",
+        "name": "Francis George, Solicitor Advocate",
+        "description": "Civil litigation, business law and family law.",
+        "telephone": "+1-281-290-4755",
+        "email": "Mail@ourdomain.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "32 Street",
+          "addressLocality": "London"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="dist/output.css" />
+    <script src="js/main.js" defer></script>
+    <script src="js/form.js" defer></script>
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to main content</a>
 
-<!-- STEP 2: Header + mobile menu -->
-<header class="site-header fixed inset-x-0 top-0 z-30">
-  <div class="header-row mx-auto flex w-full items-center justify-between gap-6 px-5 py-6 sm:px-8 lg:px-16 lg:pt-10">
-    <a href="#top" aria-label="FG, Francis George home" class="site-logo font-serif text-5xl leading-none text-tan lg:text-[3.75rem]">FG</a>
-    <nav aria-label="Primary" class="hidden lg:block xl:ml-[19vw]">
-      <ul class="flex gap-8 xl:gap-10">
-        <li><a class="nav-link" href="#top">Home</a></li>
-        <li><a class="nav-link" href="#about">About</a></li>
-        <li><a class="nav-link" href="#services">Services</a></li>
-        <li><a class="nav-link" href="blog.html">Blog</a></li>
-      </ul>
-    </nav>
-    <a href="tel:+12812904755" class="nav-link hidden text-gray1 xl:ml-auto xl:mr-6 xl:block">Tel: 281-290-4755</a>
-    <a href="#contact" class="btn btn-primary hidden lg:inline-flex">Contact</a>
-    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" class="-mr-2 inline-flex h-11 w-11 items-center justify-center text-cream lg:hidden">
-      <span class="sr-only">Open menu</span>
-      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-    </button>
-  </div>
-</header>
-
-<div id="mobile-menu" class="fixed inset-0 z-40 hidden overflow-y-auto bg-black lg:hidden" role="dialog" aria-modal="true" aria-label="Main menu">
-  <div class="wrap flex items-center justify-between py-6">
-    <span class="font-serif text-4xl text-tan" aria-hidden="true">FG</span>
-    <button id="menu-close" type="button" class="-mr-2 inline-flex h-11 w-11 items-center justify-center text-cream">
-      <span class="sr-only">Close menu</span>
-      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
-    </button>
-  </div>
-  <nav aria-label="Mobile" class="wrap pt-8">
-    <ul class="grid gap-2 font-serif text-h3">
-      <li><a class="block py-3" href="#top">Home</a></li>
-      <li><a class="block py-3" href="#about">About</a></li>
-      <li><a class="block py-3" href="#services">Services</a></li>
-      <li><a class="block py-3" href="blog.html">Blog</a></li>
-    </ul>
-    <a href="tel:+12812904755" class="mt-8 block py-3 text-tan">Tel: 281-290-4755</a>
-    <a href="#contact" class="btn btn-primary mt-4 w-full">Contact</a>
-  </nav>
-</div>
-
-<main id="main">
-
-<!-- STEP 3: Hero -->
-<section id="top" aria-labelledby="hero-title" class="relative isolate overflow-hidden lg:min-h-[872px]">
-  <img src="assets/images/hero.webp" alt="Francis George, Solicitor Advocate, in a dark suit" width="1200" height="1400" fetchpriority="high" class="absolute inset-y-0 left-0 -z-20 h-full w-full object-cover object-top lg:w-[40%]">
-  <div class="absolute inset-0 -z-10 bg-black/40 lg:bg-transparent"></div>
-  <div class="mx-auto w-full max-w-[1080px] px-5 pb-36 pt-[22rem] sm:px-8 sm:pt-[28rem] lg:px-8 lg:pb-40 lg:pt-[17rem] xl:px-0">
-    <ul class="flex gap-14 text-center text-[1rem] lg:ml-[56%] xl:ml-[64%]">
-      <li><span class="block font-bold">1000+</span><span class="uppercase">Trusted Clients</span></li>
-      <li><span class="block font-bold">98%</span><span class="uppercase">Successful Cases</span></li>
-    </ul>
-    <h1 id="hero-title" class="rise gradient-text mt-2 bg-gold-text lg:-mt-1.5 bg-clip-text font-serif text-[clamp(2.5rem,12vw,4.5rem)] font-bold text-transparent lg:text-hero">Francis George</h1>
-    <div class="rise-late mt-10 grid gap-8 lg:mt-[68px] lg:grid-cols-2 lg:items-start">
-      <div class="max-w-[490px]">
-        <p class="text-h4 text-cream">Solicitor Advocate</p>
-        <p class="mt-3 text-p">Clear, honest legal advice for individuals, families and businesses. From your first consultation to the final outcome, you deal directly with an advocate who is on your side.</p>
+    <!-- STEP 2: Header + mobile menu -->
+    <header class="site-header fixed inset-x-0 top-0 z-30">
+      <div
+        class="header-row mx-auto flex w-full items-center justify-between gap-6 px-5 py-6 sm:px-8 lg:px-16 lg:pt-10"
+      >
+        <a
+          href="#top"
+          aria-label="FG, Francis George home"
+          class="site-logo font-serif text-5xl leading-none text-tan lg:text-[3.75rem]"
+          >FG</a
+        >
+        <nav aria-label="Primary" class="hidden lg:block xl:ml-[19vw]">
+          <ul class="flex gap-8 xl:gap-10">
+            <li><a class="nav-link" href="#top">Home</a></li>
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#services">Services</a></li>
+            <li><a class="nav-link" href="blog.html">Blog</a></li>
+          </ul>
+        </nav>
+        <a
+          href="tel:+12812904755"
+          class="nav-link hidden text-gray1 xl:ml-auto xl:mr-6 xl:block"
+          >Tel: 281-290-4755</a
+        >
+        <a href="#contact" class="btn btn-primary hidden lg:inline-flex"
+          >Contact</a
+        >
+        <button
+          id="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          class="-mr-2 inline-flex h-11 w-11 items-center justify-center text-cream lg:hidden"
+        >
+          <span class="sr-only">Open menu</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18" />
+          </svg>
+        </button>
       </div>
-      <div class="flex flex-wrap gap-6 lg:justify-end lg:pt-6">
-        <a href="#about" class="btn btn-primary">About Us</a>
-        <a href="#contact" class="btn btn-alt">Contact Us</a>
-      </div>
-    </div>
-  </div>
-</section>
+    </header>
 
-<!-- STEP 4: Practice areas bar -->
-<section id="services" aria-labelledby="practice-title" class="relative z-10 -mt-16 lg:-mt-[130px]">
-  <div class="wrap">
-    <div class="mx-auto max-w-[940px] border border-tan bg-gold-deep px-6 py-6 lg:py-5">
-      <h2 id="practice-title" class="sr-only">Practice areas</h2>
-      <ul class="grid gap-8 text-center text-[1.125rem] font-bold sm:flex sm:justify-around">
-        <li class="flex flex-col items-center gap-3">
-          <svg class="icon icon-thin h-12 w-12" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3.5h7l3 3V17h-10z"/><path d="M17.5 3.5v3h3M13.5 9.5h4.5M13.5 12.5h4.5"/><path d="M3.8 6.4l4.6-2.3 2.3 4.6-4.6 2.3zM7.6 11.2L4 19M2.5 21h9"/><circle cx="17" cy="19" r="2"/></svg>Civil Litigation</li>
-        <li class="flex flex-col items-center gap-3">
-          <svg class="icon icon-thin h-12 w-12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5L2.8 9h18.4zM4.5 9.5h15M5.5 11.5v6.5M9 11.5v6.5M12 11.5v6.5M15 11.5v6.5M18.5 11.5v6.5M3.5 18.5h17M2.5 21h19"/></svg>Business Law</li>
-        <li class="flex flex-col items-center gap-3">
-          <svg class="icon icon-thin h-12 w-12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v4M6 5h12M6 5l-3 5a3.4 3.4 0 006 0zM18 5l-3 5a3.4 3.4 0 006 0z"/><circle cx="12" cy="14" r="1.6"/><circle cx="7" cy="15.3" r="1.3"/><circle cx="17" cy="15.3" r="1.3"/><path d="M9.6 21.5v-2.6a2.4 2.4 0 014.8 0v2.6M4.6 21.5v-1.8a2.4 2.4 0 014.4 0M15 19.7a2.4 2.4 0 014.4 0v1.8"/></svg>Family Law</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- STEP 5: Who We Are + values -->
-<section id="about" aria-labelledby="about-title" class="pb-20 pt-20 lg:pb-[106px] lg:pt-32">
-  <div class="wrap">
-    <div class="mx-auto max-w-[680px] text-center">
-      <p class="eyebrow">Legal Advisor</p>
-      <h2 id="about-title" class="mt-6 font-serif text-h2">Who We Are</h2>
-      <p class="mt-6 text-p">We are a small, client-focused law practice built on straightforward advice and careful preparation. We take time to understand your situation, explain your options in plain language, and work for the outcome that matters most to you, in negotiation or in court.</p>
-    </div>
-    <div class="mt-16 grid items-center lg:items-end gap-x-10 gap-y-12 lg:mt-[107px] md:grid-cols-2 lg:grid-cols-[350px_1fr_335px] lg:gap-x-0">
-      <img src="assets/images/statue.webp" alt="Bronze statue of Lady Justice holding scales and a sword" width="600" height="800" loading="lazy" class="mx-auto h-auto w-48 sm:w-56 md:col-span-2 lg:order-2 lg:col-span-1">
-      <div class="grid gap-10 lg:order-1 lg:gap-[5.6rem]">
-        <article class="flex gap-[22px]">
-          <svg class="icon icon-sm mt-1 h-6 w-6" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5.8"/><path d="M12 8.6l1 2.1 2.3.3-1.7 1.6.4 2.3-2-1.1-2 1.1.4-2.3-1.7-1.6 2.3-.3z"/><path d="M3.6 9.5A9 9 0 0114.5 3.3M20.4 14.5A9 9 0 019.5 20.7"/></svg>
-          <div class="flex-1"><h3 class="border-b border-bronze pb-3 text-h4 uppercase text-cream">Loyal</h3><p class="mt-4 text-p">We stand by our clients from the first meeting to the final outcome, putting your interests first at every step.</p></div>
-        </article>
-        <article class="flex gap-[22px]">
-          <svg class="icon icon-sm mt-1 h-6 w-6" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 5-5"/></svg>
-          <div class="flex-1"><h3 class="border-b border-bronze pb-3 text-h4 uppercase text-cream">Trust</h3><p class="mt-4 text-p">Everything you tell us stays confidential. You get honest updates and no surprises, including on cost.</p></div>
-        </article>
+    <div
+      id="mobile-menu"
+      class="fixed inset-0 z-40 hidden overflow-y-auto bg-black lg:hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Main menu"
+    >
+      <div class="wrap flex items-center justify-between py-6">
+        <span class="font-serif text-4xl text-tan" aria-hidden="true">FG</span>
+        <button
+          id="menu-close"
+          type="button"
+          class="-mr-2 inline-flex h-11 w-11 items-center justify-center text-cream"
+        >
+          <span class="sr-only">Close menu</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 5l14 14M19 5L5 19" />
+          </svg>
+        </button>
       </div>
-      <div class="grid gap-10 lg:order-3 lg:gap-[5.6rem]">
-        <article class="flex gap-[22px]">
-          <svg class="icon icon-sm mt-1 h-6 w-6" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="12" height="12" rx="3"/><rect x="9" y="9" width="12" height="12" rx="3"/><rect x="10.2" y="10.2" width="3.6" height="3.6" rx=".8"/></svg>
-          <div class="flex-1"><h3 class="border-b border-bronze pb-3 text-h4 uppercase text-cream">Integrity</h3><p class="mt-4 text-p">We give the advice we would give our own family, even when it is not what you hoped to hear.</p></div>
-        </article>
-        <article class="flex gap-[22px]">
-          <svg class="icon icon-sm mt-1 h-6 w-6" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.5 3.2L4 6v5.4c0 4.2 2.8 7 7 8.4"/><path d="M7.3 11.2l2.2 2.2 3.4-3.6"/><circle cx="17" cy="13.8" r="2.3"/><path d="M12.8 21c0-2.3 1.9-4 4.2-4s4.2 1.7 4.2 4"/></svg>
-          <div class="flex-1"><h3 class="border-b border-bronze pb-3 text-h4 uppercase text-cream">Honesty</h3><p class="mt-4 text-p">We explain the risks and realistic outcomes clearly, so you can make informed decisions.</p></div>
-        </article>
-      </div>
+      <nav aria-label="Mobile" class="wrap pt-8">
+        <ul class="grid gap-2 font-serif text-h3">
+          <li><a class="block py-3" href="#top">Home</a></li>
+          <li><a class="block py-3" href="#about">About</a></li>
+          <li><a class="block py-3" href="#services">Services</a></li>
+          <li><a class="block py-3" href="blog.html">Blog</a></li>
+        </ul>
+        <a href="tel:+12812904755" class="mt-8 block py-3 text-tan"
+          >Tel: 281-290-4755</a
+        >
+        <a href="#contact" class="btn btn-primary mt-4 w-full">Contact</a>
+      </nav>
     </div>
-  </div>
-</section>
 
-<!-- STEP 6: Meet our Lawyers -->
-<section id="team" aria-labelledby="team-title" class="pb-20 lg:pb-[102px]">
-  <div class="wrap">
-    <div class="mx-auto max-w-[680px] text-center">
-      <p class="eyebrow">Legal Advisor</p>
-      <h2 id="team-title" class="mt-6 font-serif text-h2">Meet our Lawyers</h2>
-      <p class="mt-6 text-p">Our team combines courtroom experience with a practical, personal approach. Meet the lawyers who will be working on your case.</p>
-    </div>
-    <ul class="mt-16 grid gap-10 xl:-mx-7 xl:mt-[154px] xl:grid-cols-2 xl:gap-x-[62px]">
-      <li><article class="flex flex-col sm:relative">
-        <div class="relative aspect-[705/1128] w-[88%] bg-[#E9E9E9] sm:w-[48.2%]">
-          <img src="assets/images/lawyer-1.webp" alt="Steve Edwards, Associate Lawyer" width="705" height="1128" loading="lazy" class="h-full w-full object-cover">
-          <div class="absolute left-[80%] top-0 z-10 flex h-[78%] w-[23.5%] items-center justify-center bg-gold-strip" aria-hidden="true"><span class="font-serif text-h4 [writing-mode:vertical-rl] rotate-180 sm:text-[2.25rem]">Steve Edwards</span></div>
+    <main id="main">
+      <!-- STEP 3: Hero -->
+      <section
+        id="top"
+        aria-labelledby="hero-title"
+        class="relative isolate overflow-hidden lg:min-h-[872px]"
+      >
+        <img
+          src="assets/images/hero.webp"
+          alt="Francis George, Solicitor Advocate, in a dark suit"
+          width="1200"
+          height="1400"
+          fetchpriority="high"
+          class="absolute inset-y-0 left-0 -z-20 h-full w-full object-cover object-top lg:w-[40%]"
+        />
+        <div class="absolute inset-0 -z-10 bg-black/40 lg:bg-transparent"></div>
+        <div
+          class="mx-auto w-full max-w-[1080px] px-5 pb-36 pt-[22rem] sm:px-8 sm:pt-[28rem] lg:px-8 lg:pb-40 lg:pt-[17rem] xl:px-0"
+        >
+          <ul
+            class="flex gap-14 text-center text-[1rem] lg:ml-[56%] xl:ml-[64%]"
+          >
+            <li>
+              <span class="block font-bold">1000+</span
+              ><span class="uppercase">Trusted Clients</span>
+            </li>
+            <li>
+              <span class="block font-bold">98%</span
+              ><span class="uppercase">Successful Cases</span>
+            </li>
+          </ul>
+          <h1
+            id="hero-title"
+            class="rise gradient-text mt-2 bg-gold-text lg:-mt-1.5 bg-clip-text font-serif text-[clamp(2.5rem,12vw,4.5rem)] font-bold text-transparent lg:text-hero"
+          >
+            Francis George
+          </h1>
+          <div
+            class="rise-late mt-10 grid gap-8 lg:mt-[68px] lg:grid-cols-2 lg:items-start"
+          >
+            <div class="max-w-[490px]">
+              <p class="text-h4 text-cream">Solicitor Advocate</p>
+              <p class="mt-3 text-p">
+                Clear, honest legal advice for individuals, families and
+                businesses. From your first consultation to the final outcome,
+                you deal directly with an advocate who is on your side.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-6 lg:justify-end lg:pt-6">
+              <a href="#about" class="btn btn-primary">About Us</a>
+              <a href="#contact" class="btn btn-alt">Contact Us</a>
+            </div>
+          </div>
         </div>
-        <div class="mt-4 border border-tan bg-ink p-6 sm:absolute sm:bottom-[4.7%] sm:left-[47.5%] sm:right-0 sm:top-[4.7%] sm:mt-0 sm:flex sm:flex-col sm:justify-center sm:overflow-hidden sm:py-3 sm:pl-9 sm:pr-5">
-          <p class="font-bold text-tan">Associate Lawyer</p>
-          <h3 class="font-serif text-h3">Steve Edwards</h3>
-          <p class="mt-3 text-p">Steve advises individuals and businesses on civil disputes, from contract and debt claims to property matters, and represents clients in court.</p>
-          <a href="steve-edwards.html" class="btn btn-primary mt-5 self-start" aria-label="Read more about Steve Edwards">Read More</a>
-        </div>
-      </article></li>
-      <li><article class="flex flex-col sm:relative">
-        <div class="relative aspect-[705/1128] w-[88%] bg-[#E9E9E9] sm:w-[48.2%]">
-          <img src="assets/images/lawyer-2.webp" alt="Mary Johnson, Associate Lawyer" width="705" height="1128" loading="lazy" class="h-full w-full object-cover">
-          <div class="absolute left-[80%] top-0 z-10 flex h-[78%] w-[23.5%] items-center justify-center bg-gold-strip" aria-hidden="true"><span class="font-serif text-h4 [writing-mode:vertical-rl] rotate-180 sm:text-[2.25rem]">Mary Johnson</span></div>
-        </div>
-        <div class="mt-4 border border-tan bg-ink p-6 sm:absolute sm:bottom-[4.7%] sm:left-[47.5%] sm:right-0 sm:top-[4.7%] sm:mt-0 sm:flex sm:flex-col sm:justify-center sm:overflow-hidden sm:py-3 sm:pl-9 sm:pr-5">
-          <p class="font-bold text-tan">Associate Lawyer</p>
-          <h3 class="font-serif text-h3">Mary Johnson</h3>
-          <p class="mt-3 text-p">Mary supports families through separation, child arrangements and financial settlements, with calm, practical advice at a difficult time.</p>
-          <a href="mary-johnson.html" class="btn btn-primary mt-5 self-start" aria-label="Read more about Mary Johnson">Read More</a>
-        </div>
-      </article></li>
-    </ul>
-  </div>
-</section>
+      </section>
 
-<!-- STEP 7: Contact bar + form -->
-<section aria-labelledby="contact-info-title" class="pb-20 lg:pb-28">
-  <div class="wrap">
-    <div class="mx-auto max-w-[958px] border border-tan bg-gold-deep px-6 py-6 lg:py-[22px]">
-      <h2 id="contact-info-title" class="sr-only">Contact details</h2>
-      <ul class="grid gap-6 text-center font-bold sm:grid-cols-3">
-        <li><a class="flex flex-col items-center gap-3 py-0 hover:underline" href="mailto:Mail@ourdomain.com"><svg class="icon icon-thin h-12 w-12" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="1.5"/><path d="M2.8 6.2L12 13l9.2-6.8M2.8 18.5l6.4-6.2M21.2 18.5l-6.4-6.2"/></svg>Mail@ourdomain.com</a></li>
-        <li class="flex flex-col items-center gap-3 py-0"><svg class="icon icon-thin h-10 w-10" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7.5-6.5 7.5-12.2a7.5 7.5 0 10-15 0C4.5 15.5 12 22 12 22z"/><circle cx="12" cy="9.8" r="2.7"/></svg><address class="not-italic">32 Street London</address></li>
-        <li><a class="flex flex-col items-center gap-3 py-0 hover:underline" href="tel:+12812904755"><svg class="icon icon-thin h-10 w-10" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>Tel: 281-290-4755</a></li>
-      </ul>
-    </div>
-  </div>
-</section>
+      <!-- STEP 4: Practice areas bar -->
+      <section
+        id="services"
+        aria-labelledby="practice-title"
+        class="relative z-10 -mt-16 lg:-mt-[130px]"
+      >
+        <div class="wrap">
+          <div
+            class="mx-auto max-w-[940px] border border-tan bg-gold-deep px-6 py-6 lg:py-5"
+          >
+            <h2 id="practice-title" class="sr-only">Practice areas</h2>
+            <ul
+              class="grid gap-8 text-center text-[1.125rem] font-bold sm:flex sm:justify-around"
+            >
+              <li class="flex flex-col items-center gap-3">
+                <svg
+                  class="icon icon-thin h-12 w-12"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path d="M10.5 3.5h7l3 3V17h-10z" />
+                  <path d="M17.5 3.5v3h3M13.5 9.5h4.5M13.5 12.5h4.5" />
+                  <path
+                    d="M3.8 6.4l4.6-2.3 2.3 4.6-4.6 2.3zM7.6 11.2L4 19M2.5 21h9"
+                  />
+                  <circle cx="17" cy="19" r="2" /></svg
+                >Civil Litigation
+              </li>
+              <li class="flex flex-col items-center gap-3">
+                <svg
+                  class="icon icon-thin h-12 w-12"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 3.5L2.8 9h18.4zM4.5 9.5h15M5.5 11.5v6.5M9 11.5v6.5M12 11.5v6.5M15 11.5v6.5M18.5 11.5v6.5M3.5 18.5h17M2.5 21h19"
+                  /></svg
+                >Business Law
+              </li>
+              <li class="flex flex-col items-center gap-3">
+                <svg
+                  class="icon icon-thin h-12 w-12"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 2v4M6 5h12M6 5l-3 5a3.4 3.4 0 006 0zM18 5l-3 5a3.4 3.4 0 006 0z"
+                  />
+                  <circle cx="12" cy="14" r="1.6" />
+                  <circle cx="7" cy="15.3" r="1.3" />
+                  <circle cx="17" cy="15.3" r="1.3" />
+                  <path
+                    d="M9.6 21.5v-2.6a2.4 2.4 0 014.8 0v2.6M4.6 21.5v-1.8a2.4 2.4 0 014.4 0M15 19.7a2.4 2.4 0 014.4 0v1.8"
+                  /></svg
+                >Family Law
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
 
-<section id="contact" aria-labelledby="contact-title" class="pb-20 lg:pb-28">
-  <div class="wrap">
-    <div class="mx-auto max-w-[820px] text-center">
-      <p class="eyebrow">Get in touch</p>
-      <h2 id="contact-title" class="mt-6 font-serif text-h2">Request a Free Consultation</h2>
-      <p class="mx-auto mt-6 max-w-[680px] text-p">Tell us about your case. We reply within one business day.</p>
-    </div>
-    <form id="contact-form" action="https://formspree.io/f/xljndwwy" method="POST" class="mx-auto mt-12 grid max-w-[958px] gap-x-[22px] gap-y-5 lg:mt-[86px] sm:grid-cols-2" novalidate>
-      <input type="hidden" name="_subject" value="New consultation request from the website">
-      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden">
-      <div><div class="field"><label for="f-name">Name <span aria-hidden="true">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" required aria-required="true" aria-describedby="f-name-error"></div><p id="f-name-error" class="mt-1 text-small text-rose-light empty:hidden"></p></div>
-      <div><div class="field"><label for="f-email">Email <span aria-hidden="true">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" required aria-required="true" aria-describedby="f-email-error"></div><p id="f-email-error" class="mt-1 text-small text-rose-light empty:hidden"></p></div>
-      <div><div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="f-phone-error"></div><p id="f-phone-error" class="mt-1 text-small text-rose-light empty:hidden"></p></div>
-      <div><div class="field"><label for="f-service">Services</label><select id="f-service" name="service"><option value="">Select a service</option><option>Civil Litigation</option><option>Business Law</option><option>Family Law</option><option>Other</option></select></div></div>
-      <div class="sm:col-span-2"><div class="field"><label for="f-message">Message <span aria-hidden="true">*</span></label><textarea id="f-message" name="message" rows="3" required aria-required="true" aria-describedby="f-message-error"></textarea></div><p id="f-message-error" class="mt-1 text-small text-rose-light empty:hidden"></p></div>
-      <div class="mt-4 flex flex-wrap items-center gap-4 sm:col-span-2">
-        <button type="submit" class="btn btn-primary">Send Request</button>
-        <p class="text-small text-gray1">* Required</p>
-        <p id="form-status" role="status" aria-live="polite" class="w-full text-small text-cream empty:hidden"></p>
+      <!-- STEP 5: Who We Are + values -->
+      <section
+        id="about"
+        aria-labelledby="about-title"
+        class="pb-20 pt-20 lg:pb-[106px] lg:pt-32"
+      >
+        <div class="wrap">
+          <div class="mx-auto max-w-[680px] text-center">
+            <p class="eyebrow">Legal Advisor</p>
+            <h2 id="about-title" class="mt-6 font-serif text-h2">Who We Are</h2>
+            <p class="mt-6 text-p">
+              We are a small, client-focused law practice built on
+              straightforward advice and careful preparation. We take time to
+              understand your situation, explain your options in plain language,
+              and work for the outcome that matters most to you, in negotiation
+              or in court.
+            </p>
+          </div>
+          <div
+            class="mt-16 grid items-center lg:items-end gap-x-10 gap-y-12 lg:mt-[107px] md:grid-cols-2 lg:grid-cols-[350px_1fr_335px] lg:gap-x-0"
+          >
+            <img
+              src="assets/images/statue.webp"
+              alt="Bronze statue of Lady Justice holding scales and a sword"
+              width="600"
+              height="800"
+              loading="lazy"
+              class="mx-auto h-auto w-48 sm:w-56 md:col-span-2 lg:order-2 lg:col-span-1"
+            />
+            <div class="grid gap-10 lg:order-1 lg:gap-[5.6rem]">
+              <article class="flex gap-[22px]">
+                <svg
+                  class="icon icon-sm mt-1 h-6 w-6"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="5.8" />
+                  <path
+                    d="M12 8.6l1 2.1 2.3.3-1.7 1.6.4 2.3-2-1.1-2 1.1.4-2.3-1.7-1.6 2.3-.3z"
+                  />
+                  <path
+                    d="M3.6 9.5A9 9 0 0114.5 3.3M20.4 14.5A9 9 0 019.5 20.7"
+                  />
+                </svg>
+                <div class="flex-1">
+                  <h3
+                    class="border-b border-bronze pb-3 text-h4 uppercase text-cream"
+                  >
+                    Loyal
+                  </h3>
+                  <p class="mt-4 text-p">
+                    We stand by our clients from the first meeting to the final
+                    outcome, putting your interests first at every step.
+                  </p>
+                </div>
+              </article>
+              <article class="flex gap-[22px]">
+                <svg
+                  class="icon icon-sm mt-1 h-6 w-6"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" />
+                  <path d="M8.5 12l2.5 2.5 5-5" />
+                </svg>
+                <div class="flex-1">
+                  <h3
+                    class="border-b border-bronze pb-3 text-h4 uppercase text-cream"
+                  >
+                    Trust
+                  </h3>
+                  <p class="mt-4 text-p">
+                    Everything you tell us stays confidential. You get honest
+                    updates and no surprises, including on cost.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="grid gap-10 lg:order-3 lg:gap-[5.6rem]">
+              <article class="flex gap-[22px]">
+                <svg
+                  class="icon icon-sm mt-1 h-6 w-6"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="12" height="12" rx="3" />
+                  <rect x="9" y="9" width="12" height="12" rx="3" />
+                  <rect x="10.2" y="10.2" width="3.6" height="3.6" rx=".8" />
+                </svg>
+                <div class="flex-1">
+                  <h3
+                    class="border-b border-bronze pb-3 text-h4 uppercase text-cream"
+                  >
+                    Integrity
+                  </h3>
+                  <p class="mt-4 text-p">
+                    We give the advice we would give our own family, even when
+                    it is not what you hoped to hear.
+                  </p>
+                </div>
+              </article>
+              <article class="flex gap-[22px]">
+                <svg
+                  class="icon icon-sm mt-1 h-6 w-6"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path d="M11.5 3.2L4 6v5.4c0 4.2 2.8 7 7 8.4" />
+                  <path d="M7.3 11.2l2.2 2.2 3.4-3.6" />
+                  <circle cx="17" cy="13.8" r="2.3" />
+                  <path d="M12.8 21c0-2.3 1.9-4 4.2-4s4.2 1.7 4.2 4" />
+                </svg>
+                <div class="flex-1">
+                  <h3
+                    class="border-b border-bronze pb-3 text-h4 uppercase text-cream"
+                  >
+                    Honesty
+                  </h3>
+                  <p class="mt-4 text-p">
+                    We explain the risks and realistic outcomes clearly, so you
+                    can make informed decisions.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 6: Meet our Lawyers -->
+      <section
+        id="team"
+        aria-labelledby="team-title"
+        class="pb-20 lg:pb-[102px]"
+      >
+        <div class="wrap">
+          <div class="mx-auto max-w-[680px] text-center">
+            <p class="eyebrow">Legal Advisor</p>
+            <h2 id="team-title" class="mt-6 font-serif text-h2">
+              Meet our Lawyers
+            </h2>
+            <p class="mt-6 text-p">
+              Our team combines courtroom experience with a practical, personal
+              approach. Meet the lawyers who will be working on your case.
+            </p>
+          </div>
+          <ul
+            class="mt-16 grid gap-10 xl:-mx-7 xl:mt-[154px] xl:grid-cols-2 xl:gap-x-[62px]"
+          >
+            <li>
+              <article class="flex flex-col sm:relative">
+                <div
+                  class="relative aspect-[705/1128] w-[88%] bg-[#E9E9E9] sm:w-[48.2%]"
+                >
+                  <img
+                    src="assets/images/lawyer-1.webp"
+                    alt="Steve Edwards, Associate Lawyer"
+                    width="705"
+                    height="1128"
+                    loading="lazy"
+                    class="h-full w-full object-cover"
+                  />
+                  <div
+                    class="absolute left-[80%] top-0 z-10 flex h-[78%] w-[23.5%] items-center justify-center bg-gold-strip"
+                    aria-hidden="true"
+                  >
+                    <span
+                      class="font-serif text-h4 [writing-mode:vertical-rl] rotate-180 sm:text-[2.25rem]"
+                      >Steve Edwards</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="mt-4 border border-tan bg-ink p-6 sm:absolute sm:bottom-[4.7%] sm:left-[47.5%] sm:right-0 sm:top-[4.7%] sm:mt-0 sm:flex sm:flex-col sm:justify-center sm:overflow-hidden sm:py-3 sm:pl-9 sm:pr-5"
+                >
+                  <p class="font-bold text-tan">Associate Lawyer</p>
+                  <h3 class="font-serif text-h3">Steve Edwards</h3>
+                  <p class="mt-3 text-p">
+                    Steve advises individuals and businesses on civil disputes,
+                    from contract and debt claims to property matters, and
+                    represents clients in court.
+                  </p>
+                  <a
+                    href="steve-edwards.html"
+                    class="btn btn-primary mt-5 self-start"
+                    >Read More<span class="sr-only">
+                      about Steve Edwards</span
+                    ></a
+                  >
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="flex flex-col sm:relative">
+                <div
+                  class="relative aspect-[705/1128] w-[88%] bg-[#E9E9E9] sm:w-[48.2%]"
+                >
+                  <img
+                    src="assets/images/lawyer-2.webp"
+                    alt="Mary Johnson, Associate Lawyer"
+                    width="705"
+                    height="1128"
+                    loading="lazy"
+                    class="h-full w-full object-cover"
+                  />
+                  <div
+                    class="absolute left-[80%] top-0 z-10 flex h-[78%] w-[23.5%] items-center justify-center bg-gold-strip"
+                    aria-hidden="true"
+                  >
+                    <span
+                      class="font-serif text-h4 [writing-mode:vertical-rl] rotate-180 sm:text-[2.25rem]"
+                      >Mary Johnson</span
+                    >
+                  </div>
+                </div>
+                <div
+                  class="mt-4 border border-tan bg-ink p-6 sm:absolute sm:bottom-[4.7%] sm:left-[47.5%] sm:right-0 sm:top-[4.7%] sm:mt-0 sm:flex sm:flex-col sm:justify-center sm:overflow-hidden sm:py-3 sm:pl-9 sm:pr-5"
+                >
+                  <p class="font-bold text-tan">Associate Lawyer</p>
+                  <h3 class="font-serif text-h3">Mary Johnson</h3>
+                  <p class="mt-3 text-p">
+                    Mary supports families through separation, child
+                    arrangements and financial settlements, with calm, practical
+                    advice at a difficult time.
+                  </p>
+                  <a
+                    href="mary-johnson.html"
+                    class="btn btn-primary mt-5 self-start"
+                    >Read More<span class="sr-only">
+                      about Mary Johnson</span
+                    ></a
+                  >
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- STEP 7: Contact bar + form -->
+      <section aria-labelledby="contact-info-title" class="pb-20 lg:pb-28">
+        <div class="wrap">
+          <div
+            class="mx-auto max-w-[958px] border border-tan bg-gold-deep px-6 py-6 lg:py-[22px]"
+          >
+            <h2 id="contact-info-title" class="sr-only">Contact details</h2>
+            <ul class="grid gap-6 text-center font-bold sm:grid-cols-3">
+              <li>
+                <a
+                  class="flex flex-col items-center gap-3 py-0 hover:underline"
+                  href="mailto:Mail@ourdomain.com"
+                  ><svg
+                    class="icon icon-thin h-12 w-12"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <rect x="2.5" y="4.5" width="19" height="15" rx="1.5" />
+                    <path
+                      d="M2.8 6.2L12 13l9.2-6.8M2.8 18.5l6.4-6.2M21.2 18.5l-6.4-6.2"
+                    /></svg
+                  >Mail@ourdomain.com</a
+                >
+              </li>
+              <li class="flex flex-col items-center gap-3 py-0">
+                <svg
+                  class="icon icon-thin h-10 w-10"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 22s7.5-6.5 7.5-12.2a7.5 7.5 0 10-15 0C4.5 15.5 12 22 12 22z"
+                  />
+                  <circle cx="12" cy="9.8" r="2.7" />
+                </svg>
+                <address class="not-italic">32 Street London</address>
+              </li>
+              <li>
+                <a
+                  class="flex flex-col items-center gap-3 py-0 hover:underline"
+                  href="tel:+12812904755"
+                  ><svg
+                    class="icon icon-thin h-10 w-10"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"
+                    /></svg
+                  >Tel: 281-290-4755</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="contact"
+        aria-labelledby="contact-title"
+        class="pb-20 lg:pb-28"
+      >
+        <div class="wrap">
+          <div class="mx-auto max-w-[820px] text-center">
+            <p class="eyebrow">Get in touch</p>
+            <h2 id="contact-title" class="mt-6 font-serif text-h2">
+              Request a Free Consultation
+            </h2>
+            <p class="mx-auto mt-6 max-w-[680px] text-p">
+              Tell us about your case. We reply within one business day.
+            </p>
+          </div>
+          <form
+            id="contact-form"
+            action="https://formspree.io/f/xljndwwy"
+            method="POST"
+            class="mx-auto mt-12 grid max-w-[958px] gap-x-[22px] gap-y-5 lg:mt-[86px] sm:grid-cols-2"
+            novalidate
+          >
+            <input
+              type="hidden"
+              name="_subject"
+              value="New consultation request from the website"
+            />
+            <input
+              type="text"
+              name="_gotcha"
+              tabindex="-1"
+              autocomplete="off"
+              aria-hidden="true"
+              class="hidden"
+            />
+            <div>
+              <div class="field">
+                <label for="f-name"
+                  >Name <span aria-hidden="true">*</span></label
+                ><input
+                  id="f-name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                  aria-describedby="f-name-error"
+                />
+              </div>
+              <p
+                id="f-name-error"
+                class="mt-1 text-small text-rose-light empty:hidden"
+              ></p>
+            </div>
+            <div>
+              <div class="field">
+                <label for="f-email"
+                  >Email <span aria-hidden="true">*</span></label
+                ><input
+                  id="f-email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  aria-required="true"
+                  aria-describedby="f-email-error"
+                />
+              </div>
+              <p
+                id="f-email-error"
+                class="mt-1 text-small text-rose-light empty:hidden"
+              ></p>
+            </div>
+            <div>
+              <div class="field">
+                <label for="f-phone">Phone</label
+                ><input
+                  id="f-phone"
+                  name="phone"
+                  type="tel"
+                  autocomplete="tel"
+                  aria-describedby="f-phone-error"
+                />
+              </div>
+              <p
+                id="f-phone-error"
+                class="mt-1 text-small text-rose-light empty:hidden"
+              ></p>
+            </div>
+            <div>
+              <div class="field">
+                <label for="f-service">Services</label
+                ><select id="f-service" name="service">
+                  <option value="">Select a service</option>
+                  <option>Civil Litigation</option>
+                  <option>Business Law</option>
+                  <option>Family Law</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="sm:col-span-2">
+              <div class="field">
+                <label for="f-message"
+                  >Message <span aria-hidden="true">*</span></label
+                ><textarea
+                  id="f-message"
+                  name="message"
+                  rows="3"
+                  required
+                  aria-required="true"
+                  aria-describedby="f-message-error"
+                ></textarea>
+              </div>
+              <p
+                id="f-message-error"
+                class="mt-1 text-small text-rose-light empty:hidden"
+              ></p>
+            </div>
+            <div class="mt-4 flex flex-wrap items-center gap-4 sm:col-span-2">
+              <button type="submit" class="btn btn-primary">
+                Send Request
+              </button>
+              <p class="text-small text-gray1">* Required</p>
+              <p
+                id="form-status"
+                role="status"
+                aria-live="polite"
+                class="w-full text-small text-cream empty:hidden"
+              ></p>
+            </div>
+          </form>
+          <nav aria-label="Social media" class="mt-14">
+            <ul class="flex justify-center gap-[18px]">
+              <li>
+                <a
+                  href="https://facebook.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Facebook (opens in a new tab)"
+                  class="inline-flex h-[52px] w-[52px] items-center justify-center text-tan transition-colors hover:text-cream"
+                  ><svg
+                    class="icon icon-thin h-12 w-12"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="3" />
+                    <path d="M15 8h-1.5A1.5 1.5 0 0012 9.5V21M9.5 13h5" /></svg
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="https://x.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="X (opens in a new tab)"
+                  class="inline-flex h-[52px] w-[52px] items-center justify-center text-tan transition-colors hover:text-cream"
+                  ><svg
+                    class="icon icon-thin h-12 w-12"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M3 3l7.2 9.6L3 21h1.8l6.2-6.9L16 21h5l-7.6-10.2L20.4 3h-1.8l-5.7 6.3L8 3z"
+                    /></svg
+                ></a>
+              </li>
+              <li>
+                <a
+                  href="https://instagram.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram (opens in a new tab)"
+                  class="inline-flex h-[52px] w-[52px] items-center justify-center text-tan transition-colors hover:text-cream"
+                  ><svg
+                    class="icon icon-thin h-12 w-12"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.2" cy="6.8" r=".6" /></svg
+                ></a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </section>
+    </main>
+
+    <!-- STEP 8: Footer -->
+    <footer class="border-t border-bronze">
+      <div
+        class="wrap flex flex-col items-center gap-6 py-10 text-center lg:flex-row lg:justify-between lg:text-left"
+      >
+        <a
+          href="#top"
+          aria-label="FG, back to top"
+          class="font-serif text-4xl text-tan"
+          >FG</a
+        >
+        <nav aria-label="Footer">
+          <ul class="flex flex-wrap justify-center gap-x-8 gap-y-2">
+            <li><a class="nav-link" href="#top">Home</a></li>
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#services">Services</a></li>
+            <li><a class="nav-link" href="blog.html">Blog</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <p class="text-small text-gray1">
+          &copy; 2026 Francis George, Solicitor Advocate.
+        </p>
       </div>
-    </form>
-    <nav aria-label="Social media" class="mt-14">
-      <ul class="flex justify-center gap-[18px]">
-        <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)" class="inline-flex h-[52px] w-[52px] items-center justify-center text-tan transition-colors hover:text-cream"><svg class="icon icon-thin h-12 w-12" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M15 8h-1.5A1.5 1.5 0 0012 9.5V21M9.5 13h5"/></svg></a></li>
-        <li><a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (opens in a new tab)" class="inline-flex h-[52px] w-[52px] items-center justify-center text-tan transition-colors hover:text-cream"><svg class="icon icon-thin h-12 w-12" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l7.2 9.6L3 21h1.8l6.2-6.9L16 21h5l-7.6-10.2L20.4 3h-1.8l-5.7 6.3L8 3z"/></svg></a></li>
-        <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)" class="inline-flex h-[52px] w-[52px] items-center justify-center text-tan transition-colors hover:text-cream"><svg class="icon icon-thin h-12 w-12" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a></li>
-      </ul>
-    </nav>
-  </div>
-</section>
-
-</main>
-
-<!-- STEP 8: Footer -->
-<footer class="border-t border-bronze">
-  <div class="wrap flex flex-col items-center gap-6 py-10 text-center lg:flex-row lg:justify-between lg:text-left">
-    <a href="#top" aria-label="FG, back to top" class="font-serif text-4xl text-tan">FG</a>
-    <nav aria-label="Footer"><ul class="flex flex-wrap justify-center gap-x-8 gap-y-2">
-      <li><a class="nav-link" href="#top">Home</a></li><li><a class="nav-link" href="#about">About</a></li><li><a class="nav-link" href="#services">Services</a></li><li><a class="nav-link" href="blog.html">Blog</a></li><li><a class="nav-link" href="#contact">Contact</a></li>
-    </ul></nav>
-    <p class="text-small text-gray1">&copy; 2026 Francis George, Solicitor Advocate.</p>
-  </div>
-  <p class="wrap pb-10 text-center text-small text-gray1">Website design based on <a class="underline hover:text-cream" href="https://www.figma.com/community/file/1560266700490212315/elegant-dark-law-firm-website">&ldquo;Elegant Dark Law Firm Website&rdquo;</a> by Naghmeh, licensed under <a class="underline hover:text-cream" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Adapted for the web.</p>
-</footer>
-</body>
+      <p class="wrap pb-10 text-center text-small text-gray1">
+        Website design based on
+        <a
+          class="underline hover:text-cream"
+          href="https://www.figma.com/community/file/1560266700490212315/elegant-dark-law-firm-website"
+          >&ldquo;Elegant Dark Law Firm Website&rdquo;</a
+        >
+        by Naghmeh, licensed under
+        <a
+          class="underline hover:text-cream"
+          href="https://creativecommons.org/licenses/by/4.0/"
+          >CC BY 4.0</a
+        >. Adapted for the web.
+      </p>
+    </footer>
+  </body>
 </html>
